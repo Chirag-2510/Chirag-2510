@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Chirag 👋
 
-<!--
-**Chirag-2510/Chirag-2510** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech IT student at IIIT Allahabad interested in backend engineering, systems, and practical developer tools.
 
-Here are some ideas to get you started:
+- 🔧 I build reliable tools with C++, Python, TypeScript, and FastAPI.
+- 📚 Currently strengthening DSA, databases, operating systems, and distributed systems.
+- 🚀 Interested in software engineering internships and open-source collaboration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected work
+
+- [CacheFlow](https://github.com/Chirag-2510/CacheFlow) — an in-memory cache project with a TypeScript dashboard and Python/FastAPI backend.
+
+### Profiles
+
+- [Codeforces](https://codeforces.com/profile/Chirag-2510)
+- [LeetCode](https://leetcode.com/u/chirag_k_viramgama/)
+
+### Current focus
+
+- Interview-ready DSA and core computer-science fundamentals
+- Performance, testing, and documentation for real projects
+- Building useful software and contributing to open source
