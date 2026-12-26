@@ -9,6 +9,7 @@ B.Tech IT student at IIIT Allahabad interested in backend engineering, systems, 
 ### Selected work
 
 - [CacheFlow](https://github.com/Chirag-2510/CacheFlow) — an in-memory cache project with a TypeScript dashboard and Python/FastAPI backend.
+- [Strello](https://github.com/Chirag-2510/strello) — a study productivity workspace with Express, Supabase, Google Calendar/Gmail integrations, knowledge graphs, and quizzes.
 
 ### Profiles
 
